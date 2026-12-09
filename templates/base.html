@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Portfolio of Kaleem Hussaini, a Data Science student interested in machine learning, AI and data analytics.">
+  <title>{% block title %}Kaleem Hussaini — Data Science{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="{{ url_for('main.home') }}"><span class="brand-mark">K</span><span>Kaleem<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="{{ url_for('main.home') }}#about">About</a>
+        <a href="{{ url_for('main.home') }}#projects">Projects</a>
+        <a href="{{ url_for('main.home') }}#skills">Skills</a>
+        <a href="{{ url_for('main.home') }}#journey">Journey</a>
+        <a class="nav-cta" href="{{ url_for('main.contact') }}">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  {% block content %}{% endblock %}
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="{{ url_for('main.home') }}"><span class="brand-mark">K</span><span>Kaleem<span class="brand-dot">.</span></span></a>
+      <p>Built with care · Python, Flask and the web.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

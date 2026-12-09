@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Projects — Kaleem Hussaini{% endblock %}
+{% block content %}
+<main id="main" class="wrap inner-page">
+  <p class="eyebrow">SELECTED ACADEMIC WORK</p><h1 class="page-title">Projects & <span class="accent-text">experiments.</span></h1>
+  <p class="page-intro">A selection of coursework and innovation projects. The summaries reflect the scope described in my CV.</p>
+  <div class="all-projects">
+    <article><span>01 · AI / ENVIRONMENT</span><h2>Satellite-based Forest Monitoring System</h2><p>Designed a low-cost forest monitoring and alert concept using Google Earth API and pretrained models. The system is intended to flag decreasing forest levels and help inform forest management and plantation monitoring. Pitched at KPIT Board Peshawar as part of the AI Innovation Challenge (November 2026).</p></article>
+    <article><span>02 · HARDWARE / INNOVATION</span><h2>Automated Wire-Based Flood Alert System</h2><p>Designed a low-cost alert prototype using copper wires, battery, relay, siren and warning light. It triggers audible and visual alerts as water levels rise, with the aim of supporting early warnings in rural communities. Pitched at NIC Peshawar (December 2025).</p></article>
+    <article><span>03 · DEEP LEARNING</span><h2>Potato and Tomato Plant Disease Detection</h2><p>Applied deep learning models to identify plant diseases from photographs captured using a simple mobile camera. Completed as a sixth-semester project.</p></article>
+    <article><span>04 · MACHINE LEARNING / RESEARCH</span><h2>Social Media Usage and Mental Health</h2><p>Used machine learning and data mining techniques to explore patterns beyond traditional analysis. The CV notes ongoing research into the relationship between social media, sleep patterns and overall stress level.</p></article>
+    <article><span>05 · DATA ENGINEERING</span><h2>Data Warehouses & Data Marts on Google Cloud</h2><p>Built data warehouses and data marts using Google BigQuery, created star and snowflake schemas, and worked on query optimization.</p></article>
+    <article><span>06 · DATABASES</span><h2>Employee Database Management System</h2><p>Developed an employee-records database management system using MySQL and PostgreSQL. Further project details are linked from my LinkedIn profile.</p></article>
+    <article><span>07 · JAVA / UI</span><h2>Library Management System</h2><p>Created a GUI-based library management system using Java OOP and MySQL, with interface design in Figma.</p></article>
+    <article><span>08 · SENSORS / AUTOMATION</span><h2>Smart Bridge</h2><p>Worked on an automated bridge concept using moisture sensors and servo motors designed to rotate 90 degrees for flood prevention.</p></article>
+    <article><span>09 · DATA ANALYSIS</span><h2>Titanic Dataset Exploratory Analysis</h2><p>Led a three-person team analyzing 900 instances, built predictive models with 89.76% reported accuracy, visualized survival trends using Matplotlib and Seaborn, and implemented a confusion matrix.</p></article>
+    <article><span>10 · PYTHON</span><h2>Encryption & Decryption Program</h2><p>Developed a Python encryption tool using dictionary mapping, supporting interactive input and file-based encryption.</p></article>
+    <article><span>11 · PYTHON / GUI</span><h2>GUI-Based Calculator</h2><p>Built an interactive calculator with Tkinter and designed its user interface in Figma.</p></article>
+    <article><span>12 · ALGORITHMS</span><h2>Sorting Algorithm Practice</h2><p>Worked on sorting algorithms, including Bubble Sort improvements and Quick Sort.</p></article>
+  </div>
+  <div class="page-end"><a class="button button-primary" href="{{ url_for('main.contact') }}">Discuss a project ↗</a></div>
+</main>
+{% endblock %}
